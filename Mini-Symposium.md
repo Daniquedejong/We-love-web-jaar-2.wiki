@@ -2,6 +2,8 @@
 Dinsdag 19-09 was er een gastcollege. Een HVA docent ging spreken over web toegankelijkheid in het algemeen, een andere vrouw was doof en kwam hierover praten en een andere man (ook docent hva) had een lichamelijke beperking en kwam hierover praten.
 
 ### Johan Huijckman
+<img src='https://github.com/Daniquedejong/We-love-web-jaar-2/assets/112856683/d63fdd87-26b0-4426-a72d-e0d84df658c9' width=20%>
+
 Johan is docent aan de Hva. Hij is accessibility engineer en werkt ook bij Q42.
 Hij vertelde over zichzelf en zijn verleden bij 9292. Hier had hij de web toegankelijkheid van gemaakt. 
 
@@ -33,6 +35,8 @@ Quote: 'I'm not disabled, the world disables me' - Darice.
 
 
 ### Marie van Dries
+<img src='https://github.com/Daniquedejong/We-love-web-jaar-2/assets/112856683/5d3fcdfe-b33d-4524-acf2-faedcf721eb8' width=20%>
+
 Marie is doof en nam twee tolken mee. Zij deed alles in gebarentaal en de tolken namen om de beurt de microfoon over om te vertalen.
 
 Ze werkt bij Unc Inc. 
@@ -70,6 +74,8 @@ Quotes:
 
 
 ### Eric
+<img src='https://github.com/Daniquedejong/We-love-web-jaar-2/assets/112856683/567b70c7-7d30-4116-8034-43375cd4d727' width=20%>
+
 Eric is lichamelijk beperkt en zit in een rolstoel. 
 Hij werkt bij een bedrijf die de toegankelijkheid in Amsterdam onderzoekt. Hier heeft hij veel bij kunnen helpen en hij doet dit nog steeds. 
 
