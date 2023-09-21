@@ -1,7 +1,7 @@
 ## Gastcollege
 Dinsdag 19-09 was er een gastcollege. Een HVA docent ging spreken over web toegankelijkheid in het algemeen, een andere vrouw was doof en kwam hierover praten en een andere man (ook docent hva) had een lichamelijke beperking en kwam hierover praten.
 
-## Johan Huijckman
+### Johan Huijckman
 Johan is docent aan de Hva. Hij is accessibility engineer en werkt ook bij Q42.
 Hij vertelde over zichzelf en zijn verleden bij 9292. Hier had hij de web toegankelijkheid van gemaakt. 
 
@@ -32,7 +32,7 @@ Tip: Altijd met tab blijven testen.
 Quote: 'I'm not disabled, the world disables me' - Darice.
 
 
-## Marie van Dries
+### Marie van Dries
 Marie is doof en nam twee tolken mee. Zij deed alles in gebarentaal en de tolken namen om de beurt de microfoon over om te vertalen.
 
 Ze werkt bij Unc Inc. 
@@ -69,7 +69,7 @@ Quotes:
 'Design with us, not for us'
 
 
-## Eric
+### Eric
 Eric is lichamelijk beperkt en zit in een rolstoel. 
 Hij werkt bij een bedrijf die de toegankelijkheid in Amsterdam onderzoekt. Hier heeft hij veel bij kunnen helpen en hij doet dit nog steeds. 
 
