@@ -33,7 +33,51 @@ Quote: 'I'm not disabled, the world disables me' - Darice.
 
 
 ## Marie van Dries
+Marie is doof en nam twee tolken mee. Zij deed alles in gebarentaal en de tolken namen om de beurt de microfoon over om te vertalen.
 
+Ze werkt bij Unc Inc. 
+
+Op een dag had ze een probleem in het ov en wilde ze de NS gaan bellen. Dit doet zij dan met een gebaren tolk app. Zij laat dan in een video bel gesprek de gebaren zien en een tolk aan de andere kant van de lijn zegt dit tegen de NS bijvoorbeeld. 
+Voor juridische toestemming van dat gesprek was het een vereiste dat de beller zelf 'ja' moest zeggen. Maar Marie praat nooit en voelt zich er niet comfortabel bij, omdat ze zichzelf niet verstaat. Dit vond zij dus niet leuk. 
+Gelukkig heeft de NS hier iets aan gedaan en zijn er nu andere oplossingen voor.
+
+Ze vertelde ook dat er twee soorten doof zijn:
+1. deaf: gehoor problemen
+2. Deaf: dove identiteit (alleen gebarentaal)
+
+Gebarentaal is een vier-dimensionale taal. Het is niet universeel. In elk land is elk woord een ander teken. Je hebt zelfs dialecten.
+
+Tips:
+* Gebruik headings en subheadings
+* Maak eerst je punt en leg het daarna uit.
+* Gebruik geen jargon
+* Gebruik visuele content
+* Gebruik duidelijke kleuren
+* Gebruik ondertiteling
+* Verplicht nooit alleen een telefoonnummer, maar gebruik ook e-mail of whatsapp.
+* Probeer een dagje doof of blind te zijn en maak daarna je website pas.
+* Gebruik niet alleen je eigen perspectief, vraag een dove of blinde om je website te testen.
+
+Handig: Ondertiteling.
+Super handig: Closed captions ('geritsel' of 'ze hoest'). Zo krijgt ze veel meer mee van de situatie.
+
+80% van de mensen gebruikt ondertiteling.
+Je kan het overal kijken.
+Het is optimaal op internet, je video wordt sneller gevonden.
+
+Quotes: 
+'Design with us, not for us'
 
 
 ## Eric
+Eric is lichamelijk beperkt en zit in een rolstoel. 
+Hij werkt bij een bedrijf die de toegankelijkheid in Amsterdam onderzoekt. Hier heeft hij veel bij kunnen helpen en hij doet dit nog steeds. 
+
+Een minor heeft ooit een instrument voor hem proberen te maken. Hiervoor hebben ze zijn handen in gips laten namaken, om zo te kunnen zien wat zijn handen wel en niet kunnen. 
+Het instrument waren twee ronde ballen aan elkaar met daarop kleine rondjes die aanrakingsgevoelig zijn. Als je er een aanraakt dan maakt dat geluid. Dit was een groot succes. Iedereen kan het ook gebruiken. 
+
+Ook is de minor bezig met een website voor hem maken. Deze gaan ze dan door hem laten testen.
+
+In het ov kent Eric ook veel problemen. Er is tegenwoordig een nieuwe tram in Amsterdam met een uitschuifplank. Het enige probleem is dat deze niet automatisch is, dus kan hij er nog steeds niks mee. 
+
+Veel dingen worden toegankelijker, maar niet genoeg. 
