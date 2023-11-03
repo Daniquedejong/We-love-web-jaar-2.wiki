@@ -9,8 +9,8 @@ De link van mijn word bestandje heb ik hierna gedeeld met Badr en Stefan. Dit vo
 
 <img src='https://github.com/Daniquedejong/We-love-web-jaar-2/assets/112856683/cefb2e23-6e9c-4073-92c3-b6267bd55abe' width=30%>
 
-### Eigen project
-Bij een eigen projectje heb ik geprobeerd de site responsive te maken door middel van grid. Zie hier een stukje van de code.
+### Eigen project Novi-art
+Een vriendin van mijn ouders maakt graag kunst. Hiervoor wil ze heel graag een website hebben, dus ik heb voorgesteld om dit voor haar te doen. Ik heb een nieuwe repository gemaakt genaamd [Novi-art](https://github.com/Daniquedejong/Novi-art). Bij dit project heb ik geprobeerd de site responsive te maken door middel van grid. Zie hier een stukje van de code.
 
 ``` html
 <style>
