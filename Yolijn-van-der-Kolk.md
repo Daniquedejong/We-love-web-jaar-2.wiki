@@ -49,3 +49,19 @@ Tech-stack:
 * Elke organisatie heeft eigen naam in classes.
 * Class van webstandaarden. (Is er al een naam voor?)
 
+Design tokens in lagen:
+* Huisstijl tokens: kleurpalet, font, witruimte etc.
+* Algemene tokens: invalid color, kleur voor interactie, button focus.
+* Component tokens: invalid, border-color, achterrgrond button, tekst kleur van een card.
+* Zo kan je op 1 plek alle kleuren veranderen.
+
+Thema zit in JSON bestand, waardoor ontwerpers snel met designers werken.
+Als er een kleur in figma wordt aangepast, dan gebeurd dit ook in de JSON.
+
+Style dictionary wordt gebruikt.
+Deze bouwt costum properties.
+
+Design tokens zijn API geworden.
+
+
+
