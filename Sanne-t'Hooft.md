@@ -28,3 +28,7 @@ Een vriendin van mijn ouders maakt graag kunst. Hiervoor wil ze heel graag een w
     }
 </style>
 ```
+
+## Dinsdag 05-12
+### Transforms en transitions
+
