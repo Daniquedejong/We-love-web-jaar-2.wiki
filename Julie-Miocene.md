@@ -47,3 +47,8 @@ Om hier nog een keer op terug te komen vertelt ze wat dingen;
 * Leer nieuwe skills
 * Vind een creative community
 * Verspreid de technologie
+
+## Waar beginnen?
+* codepen.io/challenges
+* cssbattle.dev
+* 100daysCSS.com
