@@ -28,3 +28,22 @@ Ook laat ze 'Steve Gardner' zien. Hij maakt mooie 3D dingen met perspective en s
 * Eye: Ze laat ons een van haar projecten zien van een oog. In het oog gebeurt er veel en draaien er allerlei dingen. Het is met box-shadow gemaakt. 
 * Tractor: Ze laat ons haar tractor zien. In deze animatie gaat de tractor heen en weer en laat hij strepen achter. Dit moeten wielsporen voorstellen. 
 * The Oasis: Een leuk project van haar laat zien hoe twee poppetjes lopen in een stad en ze elkaar kwijt raken. Ze vinden elkaar weer terug.
+* Viking: Ze laat een projectje zien waar een viking rent. Hier legt ze uit hoe het lichaam zich verhoudt in code wereld en hoe ze het doet in code. Ze deelt het lichaam op in allemaal kleine stukjes code. 
+* Vrouwelijke astronaut: Ook laat ze een vrouw zien als astronaut. Hier verandert de achtergrond color en het poppetje lacht.
+* The last of us: Ze laat een animatie zien van de serie the last of us. Ze heeft de twee hoofdrolspelers gemaakt met CSS.
+* Drie mannen: Ze laat animaties zien van drie mannen. De hoofden bewegen op en neer.
+* Potlood: Ze laat zien hoe ze een potlood heeft gemaakt en hoe je met costum properties vanaf 1 plek alles kunt veranderen. Dit is dus handig.
+* Mosquito: Ze laat een mug zien. Ze legt uit hoe elk deeltje van de mug apart gemaakt is.
+* Fancy loader: Ze laat een mooie loader zien. Hier kun je ook met costum properties alles aanpassen.
+
+## Tip
+Als je een echt mens wil animeren; ga naar een persoon kijken en let op de dingen die veranderen aan een persoon als hij/zij beweegt. 
+
+## Waarom css?
+Om hier nog een keer op terug te komen vertelt ze wat dingen;
+* Leer nieuwe dingen
+* Probeer nieuwe dingen
+* Heb plezier en voorkom een burn out
+* Leer nieuwe skills
+* Vind een creative community
+* Verspreid de technologie
