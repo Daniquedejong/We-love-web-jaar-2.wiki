@@ -39,7 +39,7 @@ Ook laat ze 'Steve Gardner' zien. Hij maakt mooie 3D dingen met perspective en s
 ## Tip
 Als je een echt mens wil animeren; ga naar een persoon kijken en let op de dingen die veranderen aan een persoon als hij/zij beweegt. 
 
-## Waarom css?
+## Waarom CSS?
 Om hier nog een keer op terug te komen vertelt ze wat dingen;
 * Leer nieuwe dingen
 * Probeer nieuwe dingen
