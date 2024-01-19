@@ -21,4 +21,4 @@ Dingen die Fenna altijd probeert toe te passen;
 * Aria attributes
 * Toegankelijke carousels
 * Focus guards en esc key configurate voor modals en overlays
-* 
+* Kleurcontrast
