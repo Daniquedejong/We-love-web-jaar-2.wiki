@@ -25,7 +25,7 @@ Dingen die Fenna altijd probeert toe te passen;
 * Alt-text voor afbeeldingen
 * Correcte semantiek
 
-Wat kan je nog meer doen?
+## Wat kan je nog meer doen?
 * Skip to content button
 * Prefers-reduced-motion
 * Alle autoplay videos/carousels moeten gepauzeerd kunnen worden
