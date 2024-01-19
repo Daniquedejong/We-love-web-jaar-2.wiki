@@ -6,3 +6,19 @@
 
 ## Wat heeft ze gedaan?
 Ze laat oude designs zien van Mammut, Land of Ride, Moooi en Phantom.
+
+## De stack
+* Gemaakt op NextJS.
+* Css Emotion.
+* Deploy op Vercel.
+* CMS Sanity
+* Animaties via framer motion.
+
+## Accessibility 
+Veel mensen in het bedrijfsleven houden zich er niet mee bezig, maar Fenna vindt dit wel erg belangrijk, dus is hier veel mee bezig.
+Dingen die Fenna altijd probeert toe te passen;
+* Focus state voor keyboard gebruikers
+* Aria attributes
+* Toegankelijke carousels
+* Focus guards en esc key configurate voor modals en overlays
+* 
