@@ -24,3 +24,9 @@ Dingen die Fenna altijd probeert toe te passen;
 * Kleurcontrast, lettergroottes en lijnlengtes
 * Alt-text voor afbeeldingen
 * Correcte semantiek
+
+Wat kan je nog meer doen?
+* Skip to content button
+* Prefers-reduced-motion
+* Alle autoplay videos/carousels moeten gepauzeerd kunnen worden
+* Zelf een screenreader gebruiken
