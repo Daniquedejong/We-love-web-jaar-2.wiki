@@ -1,3 +1,6 @@
+<img src='https://github.com/Daniquedejong/We-love-web-jaar-2/assets/112856683/3476304f-50f1-47ad-a49a-f605e442ec8d' width=60%>
+
+
 ## Wie is Fenna?
 * Creative frontend developer
 * Veel design
